@@ -1,0 +1,65 @@
+<svg class="svg-sprite" aria-hidden="true" focusable="false">
+  <symbol id="i-bot" viewBox="0 0 48 48">
+    <line x1="24" y1="12" x2="24" y2="7.6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+    <circle cx="24" cy="5" r="2.6" fill="currentColor"/>
+    <rect x="5" y="20" width="4" height="8" rx="2" fill="currentColor"/>
+    <rect x="39" y="20" width="4" height="8" rx="2" fill="currentColor"/>
+    <rect x="10" y="12" width="28" height="26" rx="10" fill="currentColor"/>
+    <rect x="16" y="21" width="5" height="6" rx="2.5" fill="#080812"/>
+    <rect x="27" y="21" width="5" height="6" rx="2.5" fill="#080812"/>
+    <path d="M18.5 30.5q5.5 4 11 0" fill="none" stroke="#080812" stroke-width="2" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="i-insta" viewBox="0 0 24 24">
+    <rect x="3" y="3" width="18" height="18" rx="5"/>
+    <circle cx="12" cy="12" r="4"/>
+    <circle cx="17.5" cy="6.5" r="0.9" fill="currentColor"/>
+  </symbol>
+  <symbol id="i-coffee" viewBox="0 0 24 24">
+    <path d="M4 8h13v6a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5V8z"/>
+    <path d="M17 10h1.5a2.5 2.5 0 0 1 0 5H17M7 3v2M11 3v2"/>
+  </symbol>
+  <symbol id="i-chev-l" viewBox="0 0 24 24"><path d="M15 18l-6-6 6-6"/></symbol>
+  <symbol id="i-chev-r" viewBox="0 0 24 24"><path d="M9 18l6-6-6-6"/></symbol>
+</svg>
+<div class="assistant" id="assistant">
+  <section class="assistant-panel" aria-labelledby="assistant-title" hidden>
+    <header class="assistant-head">
+      <span class="avatar" aria-hidden="true"><svg class="ico"><use href="#i-bot"/></svg></span>
+      <div>
+        <strong id="assistant-title">DSX AI</strong>
+        <small>Your guided helper · tap an option</small>
+      </div>
+      <button class="assistant-close" type="button" aria-label="Close assistant">&times;</button>
+    </header>
+    <div class="assistant-log" role="log" aria-live="polite"></div>
+    <div class="typing" hidden aria-hidden="true"><span></span><span></span><span></span></div>
+    <div class="assistant-options"></div>
+    <form class="assistant-form" autocomplete="off">
+      <label class="sr-only" for="assistant-input">Your answer</label>
+      <input id="assistant-input" type="text" maxlength="300" disabled>
+      <button class="btn btn-sm" type="submit" disabled>Send</button>
+    </form>
+  </section>
+
+  <div class="dock" aria-label="Quick links">
+    <a class="dock-btn dock-insta" data-link="ig-pro" data-drag="insta" href="#" aria-label="Instagram @dsxproduction45 (opens in a new tab)" title="Instagram @dsxproduction45">
+      <svg class="ico" aria-hidden="true"><use href="#i-insta"/></svg>
+    </a>
+    <button class="assistant-fab dock-btn" type="button" data-drag="ai" aria-expanded="false" aria-label="Open the DSX AI chat" title="DSX AI">
+      <span class="fab-ping" aria-hidden="true"></span>
+      <span class="fab-avatar" aria-hidden="true">
+        <svg viewBox="0 0 48 48" focusable="false">
+          <line class="bot-antenna" x1="24" y1="12" x2="24" y2="7.6"/>
+          <circle class="bot-spark" cx="24" cy="5" r="2.6"/>
+          <rect class="bot-ear" x="5" y="20" width="4" height="8" rx="2"/>
+          <rect class="bot-ear" x="39" y="20" width="4" height="8" rx="2"/>
+          <rect class="bot-head" x="10" y="12" width="28" height="26" rx="10"/>
+          <rect class="bot-eye" x="16" y="21" width="5" height="6" rx="2.5"/>
+          <rect class="bot-eye" x="27" y="21" width="5" height="6" rx="2.5"/>
+          <path class="bot-mouth" d="M18.5 30.5q5.5 4 11 0"/>
+        </svg>
+      </span>
+      <span class="fab-dot" aria-hidden="true"></span>
+    </button>
+  </div>
+</div>

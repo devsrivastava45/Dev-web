@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# PLACEHOLDER: replace the sitemap address with your live domain after deployment.
+Sitemap: https://YOUR-DOMAIN-HERE/sitemap.xml

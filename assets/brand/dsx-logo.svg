@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <defs>
+    <linearGradient id="silver" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F4F7FB"/>
+      <stop offset="1" stop-color="#8E99A9"/>
+    </linearGradient>
+  </defs>
+  <rect width="1024" height="1024" fill="#080B12"/>
+  <svg x="232" y="100" width="560" height="560" viewBox="-10 -10 260 260">
+    <g transform="translate(-22 0)">
+      <path d="M38 70 H64 A26 50 0 0 1 64 170 H38 Z" fill="none" stroke="#00E5FF" stroke-width="16"/>
+      <g transform="translate(20 0)">
+        <path d="M146 84 C146 74 132 70 122 70 C108 70 100 78 100 90 C100 104 112 110 124 120 C138 130 148 136 148 150 C148 162 136 170 122 170 C110 170 100 164 98 154" fill="none" stroke="#00E5FF" stroke-width="16" stroke-linecap="round"/>
+      </g>
+      <g transform="translate(38 0)">
+        <path d="M158 70 L208 170 M208 70 L158 170" fill="none" stroke="url(#silver)" stroke-width="16" stroke-linecap="round"/>
+      </g>
+    </g>
+  </svg>
+  <text x="512" y="650" text-anchor="middle" xml:space="preserve" font-family="Montserrat, sans-serif" font-size="96" letter-spacing="6" fill="#F4F7FB"><tspan font-weight="800">DSX</tspan><tspan font-weight="400"> Production</tspan></text>
+  <text x="512" y="732" text-anchor="middle" font-family="Montserrat, sans-serif" font-weight="400" font-size="34" letter-spacing="9" fill="#8E99A9">IDEAS INTO INNOVATION.</text>
+</svg>
