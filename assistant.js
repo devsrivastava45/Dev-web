@@ -488,7 +488,6 @@
   function setLang(code) {
     state.lang = code;
     applyLangUI();
-    user(LANGS.find((l) => l[0] === code)[1]);
     bot(t('greet'));
     showMenu();
   }
@@ -642,30 +641,21 @@
     handleTyped(text);
   });
 
-  // ---- Start, open and close ----
-  function openPanel() {
-    panel.hidden = false;
-    fab.setAttribute('aria-expanded', 'true');
-    if (!state.started) {
-      state.started = true;
-      applyLangUI();
-      bot('Hello! I am DSX AI. Please choose your language. / कृपया अपनी भाषा चुनें।');
-      options(LANGS.map((l) => l[1]), (label) => {
-        const found = LANGS.find((l) => l[1] === label);
-        setLang(found[0]);
-      });
-    }
-    const close = panel.querySelector('.ai-close');
-    if (close) close.focus();
+  // ---- Browser AI is its own page (#ai). The page handles back navigation. ----
+  let started = false;
+  function enterChat() {
+    if (started) return;
+    started = true;
+    applyLangUI();
+    bot('Hello! I am DSX AI. Please choose your language. / कृपया अपनी भाषा चुनें।');
+    options(LANGS.map((l) => l[1]), (label) => {
+      const found = LANGS.find((l) => l[1] === label);
+      setLang(found[0]);
+    });
   }
-  function closePanel() {
-    panel.hidden = true;
-    fab.setAttribute('aria-expanded', 'false');
-    fab.focus();
+  function checkRoute() {
+    if (location.hash === '#ai') enterChat();
   }
-
-  fab.addEventListener('click', () => (panel.hidden ? openPanel() : closePanel()));
-  panel.querySelector('.ai-close').addEventListener('click', closePanel);
-  document.querySelectorAll('[data-open-ai]').forEach((b) => b.addEventListener('click', openPanel));
-  document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && !panel.hidden) closePanel(); });
+  window.addEventListener('hashchange', checkRoute);
+  checkRoute();
 })();

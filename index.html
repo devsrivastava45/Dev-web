@@ -4,22 +4,34 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Dev Srivastava | Founder, DSX Production | Web Developer in Siwan, Bihar</title>
-  <meta name="description" content="Dev Srivastava, founder of DSX Production in Siwan, Bihar. Websites, UI/UX design and custom web tools for schools, businesses and creators. We are hiring part-time developers and designers.">
-  <meta name="keywords" content="Dev Srivastava, DSX Production, web developer Siwan, web developer Bihar, website design Bihar, UI UX designer Bihar, part-time developer hiring India">
+  <meta name="description" content="Dev Srivastava, founder of DSX Production in Siwan, Bihar. Websites, UI/UX design and custom web tools for schools, businesses and creators. Browser AI assistant. We are hiring part-time developers and designers.">
+  <meta name="keywords" content="Dev Srivastava, DSX Production, web developer Siwan, web developer Bihar, website design Bihar, UI UX designer Bihar, part-time developer hiring India, DSX AI">
   <meta name="author" content="Dev Srivastava">
   <meta name="robots" content="index, follow">
   <meta property="og:title" content="Dev Srivastava | DSX Production">
-  <meta property="og:description" content="Websites, UI/UX design and custom web tools from Siwan, Bihar. Hiring part-time developers.">
+  <meta property="og:description" content="Websites, UI/UX design and custom web tools from Siwan, Bihar. Browser AI assistant. Hiring part-time developers.">
   <meta property="og:type" content="website">
   <meta name="theme-color" content="#070b14">
   <link rel="icon" href="favicon.png" type="image/png">
   <link rel="stylesheet" href="styles.css">
   <script type="application/ld+json">
-  {"@context":"https://schema.org","@type":"Person","name":"Dev Srivastava","jobTitle":"Founder, DSX Production","worksFor":{"@type":"Organization","name":"DSX Production"},"address":{"@type":"PostalAddress","addressLocality":"Siwan","addressRegion":"Bihar","addressCountry":"IN"},"email":"mailto:dsxproduction45@gmail.com","sameAs":["https://www.instagram.com/srivastava_dev.45/","https://www.instagram.com/dsxproduction45/"]}
+  {"@context":"https://schema.org","@type":"Person","name":"Dev Srivastava","jobTitle":"Founder, DSX Production","worksFor":{"@type":"Organization","name":"DSX Production","url":"https://dsxproduction.netlify.app"},"address":{"@type":"PostalAddress","addressLocality":"Siwan","addressRegion":"Bihar","addressCountry":"IN"},"email":"mailto:dsxproduction45@gmail.com","sameAs":["https://www.instagram.com/srivastava_dev.45/","https://www.instagram.com/dsxproduction45/"]}
   </script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
+
+  <!-- Loading screen (shows once per visit, tap to skip) -->
+  <div class="loader" id="loader" role="status" aria-label="Loading">
+    <div class="loader-inner">
+      <div class="loader-mark"><span>DS</span></div>
+      <div class="loader-name">Dev Srivastava</div>
+      <div class="loader-sub">DSX Production &middot; Ideas Into Innovation</div>
+      <div class="loader-bar" aria-hidden="true"><span></span></div>
+    </div>
+  </div>
+
+  <div class="progress" id="progress" aria-hidden="true"></div>
 
   <header class="topbar" id="top">
     <a class="brand" href="#top" aria-label="Dev Srivastava home"><span class="mark">DS</span><span class="brand-text">Dev Srivastava</span></a>
@@ -27,6 +39,7 @@
     <nav id="nav" class="nav" aria-label="Main">
       <a href="#about">About</a>
       <a href="#work">Work</a>
+      <a href="#ai" class="nav-ai-link">Browser AI</a>
       <a href="#services">Services</a>
       <a href="#hiring">Hiring</a>
       <a href="#support">Support</a>
@@ -35,24 +48,23 @@
   </header>
 
   <main id="main">
-    <!-- HOME -->
+    <!-- ============ HOME ============ -->
     <div id="home-view">
       <section class="hero" aria-labelledby="hero-title">
-        <div class="hero-text reveal">
-          <p class="avail"><span class="avail-dot" aria-hidden="true"></span>Open to part-time work &middot; Hiring developers</p>
-          <p class="kicker">DSX Production &middot; Siwan, Bihar, India</p>
-          <h1 id="hero-title">Dev Srivastava</h1>
-          <p class="role">Founder, DSX Production &mdash; Web Developer &amp; UI/UX Designer</p>
-          <p class="lead">I design and build fast, mobile-first websites, web apps and custom tools for schools, businesses and creators. Starter websites from <strong>&#8377;49</strong>.</p>
-          <div class="actions">
-            <a class="btn btn-primary btn-large" href="https://dsxproduction.netlify.app" target="_blank" rel="noopener noreferrer">Visit official DSX Production page &rarr;</a>
+        <div class="hero-text">
+          <p class="avail hero-in d1"><span class="avail-dot" aria-hidden="true"></span>Open to part-time work &middot; Hiring developers</p>
+          <p class="kicker hero-in d2">DSX Production &middot; Siwan, Bihar, India</p>
+          <h1 id="hero-title" class="hero-in d3"><span class="shimmer-text">Dev Srivastava</span></h1>
+          <p class="role hero-in d4">Founder, DSX Production &mdash; Web Developer &amp; UI/UX Designer</p>
+          <p class="lead hero-in d5">I design and build fast, mobile-first websites, web apps and custom tools for schools, businesses and creators. Starter websites from <strong>&#8377;49</strong>.</p>
+          <div class="actions hero-in d6">
+            <a class="btn btn-ai btn-large" href="#ai">
+              <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="7" width="16" height="12" rx="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="9.5" cy="13" r="1.4" fill="currentColor"/><circle cx="14.5" cy="13" r="1.4" fill="currentColor"/><path d="M12 7V4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+              Open Browser AI
+            </a>
+            <a class="btn btn-large" href="#work">View work</a>
           </div>
-          <div class="actions secondary">
-            <button class="btn btn-ai" type="button" data-open-ai>Ask DSX AI</button>
-            <a class="btn" href="#work">View work</a>
-            <a class="btn" href="#hiring">We are hiring</a>
-          </div>
-          <div class="social-row" aria-label="Instagram">
+          <div class="social-row hero-in d7" aria-label="Instagram">
             <a class="btn btn-insta" href="https://www.instagram.com/srivastava_dev.45/" target="_blank" rel="noopener noreferrer">
               <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.5" cy="6.5" r="1.3" fill="currentColor"/></svg>
               @srivastava_dev.45
@@ -64,11 +76,13 @@
           </div>
         </div>
 
-        <div class="hero-visual reveal">
+        <div class="hero-visual">
+          <div class="orbit" aria-hidden="true"></div>
           <button class="dp" id="dp-btn" type="button" aria-label="Open photo gallery">
             <span class="dp-fallback" aria-hidden="true">DS</span>
             <span class="dp-slides" id="dp-slides" aria-hidden="true"></span>
             <span class="ripple" aria-hidden="true"></span>
+            <span class="ripple r2" aria-hidden="true"></span>
           </button>
           <div class="tap-hint" id="tap-hint" aria-hidden="true">
             <span class="hand">&#128070;</span>
@@ -78,34 +92,76 @@
       </section>
 
       <section class="stats" aria-label="At a glance">
-        <div><strong id="stat-live">0</strong><span>Live projects</span></div>
-        <div><strong>8</strong><span>Service areas</span></div>
-        <div><strong>&#8377;49</strong><span>Starting price, eligible sites</span></div>
-        <div><strong>Siwan</strong><span>Bihar, India</span></div>
+        <div class="reveal" data-anim="pop"><strong><span data-count="4" id="stat-live">0</span></strong><span>Live projects</span></div>
+        <div class="reveal" data-anim="pop"><strong><span data-count="8">0</span></strong><span>Service areas</span></div>
+        <div class="reveal" data-anim="pop"><strong>&#8377;<span data-count="49">0</span></strong><span>Starting price, eligible sites</span></div>
+        <div class="reveal" data-anim="pop"><strong>Siwan</strong><span>Bihar, India</span></div>
+      </section>
+
+      <!-- Official website: big, glowing, animated -->
+      <section class="official-wrap">
+        <div class="official reveal" data-anim="zoom">
+          <div class="official-copy">
+            <p class="eyebrow">Official home</p>
+            <h2>DSX Production official website</h2>
+            <p>Our studio homepage with all services, projects, pricing and enquiries in one place.</p>
+          </div>
+          <a class="btn-xl btn-official" href="https://dsxproduction.netlify.app" target="_blank" rel="noopener noreferrer">
+            <span class="xl-text">Visit dsxproduction.netlify.app</span>
+            <span class="xl-arrow" aria-hidden="true">&rarr;</span>
+          </a>
+        </div>
+      </section>
+
+      <!-- Browser AI: highlighted feature -->
+      <section id="browser-ai" class="browser-ai-wrap">
+        <div class="browser-ai reveal" data-anim="slide-left">
+          <div class="browser-ai-copy">
+            <span class="tag-glow">New &middot; Browser AI</span>
+            <h2>Ask DSX AI, right in your browser</h2>
+            <p>Pick your language, tap the options you need, and send a clear enquiry in a few taps. It works in ten languages and sends your enquiry straight to the studio.</p>
+            <ul class="chips">
+              <li>10 languages</li>
+              <li>Tap-to-send options</li>
+              <li>Auto-send enquiry</li>
+            </ul>
+            <a class="btn-xl btn-ai-xl" href="#ai">
+              <span class="xl-text">Open Browser AI</span>
+              <span class="xl-arrow" aria-hidden="true">&rarr;</span>
+            </a>
+          </div>
+          <div class="demo" aria-hidden="true">
+            <div class="demo-msg bot d1">Hello! Choose your language.</div>
+            <div class="demo-msg user d2">English</div>
+            <div class="demo-msg bot d3">Which service do you need?</div>
+            <div class="demo-msg user d4">Business website</div>
+            <div class="demo-typing d5"><span></span><span></span><span></span></div>
+          </div>
+        </div>
       </section>
 
       <section id="about" class="section">
-        <div class="section-head reveal">
+        <div class="section-head reveal" data-anim="fade-up">
           <p class="eyebrow">About</p>
           <h2>Built carefully, one project at a time</h2>
         </div>
         <div class="about-grid">
-          <div class="reveal">
+          <div class="reveal" data-anim="slide-left">
             <p>I am Dev Srivastava, founder of <strong>DSX Production</strong>, a web development and UI/UX studio based in Siwan, Bihar. We build websites for schools, coaching centres, shops, personal brands and startups.</p>
             <p>The studio also builds <strong>DSX AI</strong>, a guided assistant on our website that helps visitors choose a service and send a clear enquiry in a few taps.</p>
             <p>Every project is designed mobile-first, checked on phone and desktop screens, and handed over with its source files so you own your work. Bug fixes for the work we deliver are covered for the lifetime of the project.</p>
           </div>
-          <ul class="principles reveal">
-            <li><b>Mobile-first</b><span>Designed for phones before desktops.</span></li>
-            <li><b>Clear quotes</b><span>Scope and price confirmed in writing before work starts.</span></li>
-            <li><b>Your ownership</b><span>Source files and content handed over to you.</span></li>
-            <li><b>Honest timelines</b><span>Agreed up front, never promised blindly.</span></li>
+          <ul class="principles">
+            <li class="reveal" data-anim="slide-right"><b>Mobile-first</b><span>Designed for phones before desktops.</span></li>
+            <li class="reveal" data-anim="slide-right"><b>Clear quotes</b><span>Scope and price confirmed in writing before work starts.</span></li>
+            <li class="reveal" data-anim="slide-right"><b>Your ownership</b><span>Source files and content handed over to you.</span></li>
+            <li class="reveal" data-anim="slide-right"><b>Honest timelines</b><span>Agreed up front, never promised blindly.</span></li>
           </ul>
         </div>
       </section>
 
       <section id="work" class="section section-alt">
-        <div class="section-head reveal">
+        <div class="section-head reveal" data-anim="fade-up">
           <p class="eyebrow">Work</p>
           <h2>Projects</h2>
           <p>Live projects open on their own sites in a new tab. Tap a screenshot to view it larger.</p>
@@ -114,59 +170,59 @@
       </section>
 
       <section id="services" class="section">
-        <div class="section-head reveal">
+        <div class="section-head reveal" data-anim="fade-up">
           <p class="eyebrow">Services</p>
           <h2>What I build</h2>
         </div>
         <div class="service-grid">
-          <article class="card reveal"><h3>Business Websites</h3><p>A clear, trustworthy site that presents your business and turns visitors into enquiries.</p></article>
-          <article class="card reveal"><h3>Portfolio Websites</h3><p>A personal showcase for your work, skills and story, built to stand out.</p></article>
-          <article class="card reveal"><h3>School Websites</h3><p>Admissions, notices, gallery and downloadable forms for schools and coaching centres.</p></article>
-          <article class="card reveal"><h3>E-commerce Websites</h3><p>Product pages and a clean shopping or enquiry flow for businesses selling online.</p></article>
-          <article class="card reveal"><h3>Landing Pages</h3><p>A focused single page that explains one offer and captures leads.</p></article>
-          <article class="card reveal"><h3>Website Redesign</h3><p>Modernise an outdated website while keeping what already works.</p></article>
-          <article class="card reveal"><h3>UI/UX Design</h3><p>Interface and experience design for websites, apps and product flows.</p></article>
-          <article class="card reveal"><h3>Custom Web Tools</h3><p>Tailored web tools and applications for workflows that off-the-shelf software does not cover.</p></article>
+          <article class="card reveal" data-anim="pop"><h3>Business Websites</h3><p>A clear, trustworthy site that presents your business and turns visitors into enquiries.</p></article>
+          <article class="card reveal" data-anim="pop"><h3>Portfolio Websites</h3><p>A personal showcase for your work, skills and story, built to stand out.</p></article>
+          <article class="card reveal" data-anim="pop"><h3>School Websites</h3><p>Admissions, notices, gallery and downloadable forms for schools and coaching centres.</p></article>
+          <article class="card reveal" data-anim="pop"><h3>E-commerce Websites</h3><p>Product pages and a clean shopping or enquiry flow for businesses selling online.</p></article>
+          <article class="card reveal" data-anim="pop"><h3>Landing Pages</h3><p>A focused single page that explains one offer and captures leads.</p></article>
+          <article class="card reveal" data-anim="pop"><h3>Website Redesign</h3><p>Modernise an outdated website while keeping what already works.</p></article>
+          <article class="card reveal" data-anim="pop"><h3>UI/UX Design</h3><p>Interface and experience design for websites, apps and product flows.</p></article>
+          <article class="card reveal" data-anim="pop"><h3>Custom Web Tools</h3><p>Tailored web tools and applications for workflows that off-the-shelf software does not cover.</p></article>
         </div>
 
-        <h3 class="sub-head reveal">How a project runs</h3>
-        <ol class="process reveal">
-          <li><span>01</span><b>Discover</b><p>A short call to understand your goals and audience.</p></li>
-          <li><span>02</span><b>Plan &amp; quote</b><p>A clear scope and written quote before any work begins.</p></li>
-          <li><span>03</span><b>Design</b><p>Layout and visual direction, reviewed on a clickable preview.</p></li>
-          <li><span>04</span><b>Build</b><p>Responsive, fast pages built mobile-first with your content.</p></li>
-          <li><span>05</span><b>Launch &amp; hand over</b><p>Tested on phones and desktops, published, files handed to you.</p></li>
+        <h3 class="sub-head reveal" data-anim="fade-up">How a project runs</h3>
+        <ol class="process">
+          <li class="reveal" data-anim="pop"><span>01</span><b>Discover</b><p>A short call to understand your goals and audience.</p></li>
+          <li class="reveal" data-anim="pop"><span>02</span><b>Plan &amp; quote</b><p>A clear scope and written quote before any work begins.</p></li>
+          <li class="reveal" data-anim="pop"><span>03</span><b>Design</b><p>Layout and visual direction, reviewed on a clickable preview.</p></li>
+          <li class="reveal" data-anim="pop"><span>04</span><b>Build</b><p>Responsive, fast pages built mobile-first with your content.</p></li>
+          <li class="reveal" data-anim="pop"><span>05</span><b>Launch &amp; hand over</b><p>Tested on phones and desktops, published, files handed to you.</p></li>
         </ol>
 
-        <h3 class="sub-head reveal">Questions</h3>
-        <div class="faq reveal">
-          <details><summary>How much does a website cost?</summary><p>Eligible basic websites start at &#8377;49. Other projects are quoted after we understand your requirements, and the price is confirmed in writing before work begins.</p></details>
-          <details><summary>How long does it take?</summary><p>A simple site can be ready in about a week once content is supplied. Larger projects take longer, and the timeline is agreed in the quote.</p></details>
-          <details><summary>Do I own the website and its files?</summary><p>Yes. The source files and content are handed over to you at the end of the project.</p></details>
-          <details><summary>Can you help with hosting and a domain?</summary><p>Yes. We guide you through the options and set them up with you. Hosting and domain costs are paid separately.</p></details>
+        <h3 class="sub-head reveal" data-anim="fade-up">Questions</h3>
+        <div class="faq">
+          <details class="reveal" data-anim="slide-left"><summary>How much does a website cost?</summary><p>Eligible basic websites start at &#8377;49. Other projects are quoted after we understand your requirements, and the price is confirmed in writing before work begins.</p></details>
+          <details class="reveal" data-anim="slide-left"><summary>How long does it take?</summary><p>A simple site can be ready in about a week once content is supplied. Larger projects take longer, and the timeline is agreed in the quote.</p></details>
+          <details class="reveal" data-anim="slide-left"><summary>Do I own the website and its files?</summary><p>Yes. The source files and content are handed over to you at the end of the project.</p></details>
+          <details class="reveal" data-anim="slide-left"><summary>Can you help with hosting and a domain?</summary><p>Yes. We guide you through the options and set them up with you. Hosting and domain costs are paid separately.</p></details>
         </div>
       </section>
 
       <section id="hiring" class="section section-alt">
-        <div class="section-head reveal">
+        <div class="section-head reveal" data-anim="fade-up">
           <p class="eyebrow">We are hiring</p>
           <h2>Part-time developers and designers</h2>
           <p>DSX Production is growing and looking for part-time team members who care about clean, fast and honest work.</p>
         </div>
         <div class="role-grid">
-          <article class="card role-card reveal">
+          <article class="card role-card reveal" data-anim="slide-left">
             <span class="tag">Part-time</span>
             <h3>Frontend Developer</h3>
             <p>HTML, CSS and JavaScript. Build responsive pages and interactive sections.</p>
             <a class="btn btn-small" href="#apply" data-role="Frontend Developer">Apply for this role</a>
           </article>
-          <article class="card role-card reveal">
+          <article class="card role-card reveal" data-anim="zoom">
             <span class="tag">Part-time</span>
             <h3>Backend / Python Developer</h3>
             <p>Python, APIs and automation for forms, bots and custom web tools.</p>
             <a class="btn btn-small" href="#apply" data-role="Backend / Python Developer">Apply for this role</a>
           </article>
-          <article class="card role-card reveal">
+          <article class="card role-card reveal" data-anim="slide-right">
             <span class="tag">Part-time</span>
             <h3>UI/UX Designer</h3>
             <p>Wireframes, mobile-first layouts and clickable prototypes for clients.</p>
@@ -175,7 +231,7 @@
         </div>
         <p class="hint reveal">Working hours are flexible. Location: remote-friendly, or Siwan, Bihar. Pay is discussed on the first call.</p>
 
-        <form class="apply-form reveal" id="apply" novalidate>
+        <form class="apply-form reveal" data-anim="pop" id="apply" novalidate>
           <h3>Apply now</h3>
           <div class="form-grid">
             <label>Full name<input name="name" required autocomplete="name" placeholder="Your name"></label>
@@ -196,19 +252,26 @@
         </form>
       </section>
 
+      <!-- Support: highlighted with animated coffee -->
       <section id="support" class="section">
-        <div class="section-head reveal">
+        <div class="section-head reveal" data-anim="fade-up">
           <p class="eyebrow">Support</p>
           <h2>Support the creator</h2>
           <p>We run free sites and projects so good ideas do not stay offline just because of cost. Support is optional and never changes the price of any service.</p>
         </div>
         <div class="support-grid">
-          <div class="card support-card reveal">
+          <div class="card support-card support-coffee reveal" data-anim="pop">
+            <div class="cup" aria-hidden="true">
+              <span class="steam s1"></span><span class="steam s2"></span><span class="steam s3"></span>
+              <svg viewBox="0 0 120 110"><path d="M18 40h70v30a30 30 0 0 1-30 30H48A30 30 0 0 1 18 70z" fill="url(#cupg)"/><path d="M88 48h8a14 14 0 0 1 0 28h-8" fill="none" stroke="#ffb547" stroke-width="7"/><ellipse cx="53" cy="40" rx="35" ry="7" fill="#ffcf6b"/><defs><linearGradient id="cupg" x1="0" x2="1"><stop offset="0" stop-color="#ffcf6b"/><stop offset="1" stop-color="#ffb547"/></linearGradient></defs></svg>
+            </div>
             <h3>Buy me a coffee</h3>
             <p>Opens your UPI app with <strong>&#8377;19</strong> already filled in. You can change the amount before paying.</p>
-            <a class="btn btn-amber btn-large" id="coffee-btn" href="#">Buy me a coffee &middot; &#8377;19</a>
+            <a class="btn-xl btn-amber" id="coffee-btn" href="#">
+              <span class="xl-text">Buy me a coffee &middot; &#8377;19</span>
+            </a>
           </div>
-          <div class="card support-card reveal">
+          <div class="card support-card reveal" data-anim="pop">
             <h3>Pay with UPI</h3>
             <p>UPI ID</p>
             <div class="copy-row">
@@ -221,16 +284,16 @@
       </section>
 
       <section id="contact" class="section section-alt">
-        <div class="section-head reveal">
+        <div class="section-head reveal" data-anim="fade-up">
           <p class="eyebrow">Contact</p>
           <h2>Let&rsquo;s work together</h2>
         </div>
         <div class="contact-grid">
-          <a class="card contact-card reveal" href="mailto:dsxproduction45@gmail.com"><b>Email</b><span>dsxproduction45@gmail.com</span></a>
-          <a class="card contact-card reveal" href="https://wa.me/918368283753?text=Hello%20Dev%2C%20I%20visited%20your%20portfolio." target="_blank" rel="noopener noreferrer"><b>WhatsApp</b><span>+91 83682 83753</span></a>
-          <a class="card contact-card reveal" href="https://www.instagram.com/srivastava_dev.45/" target="_blank" rel="noopener noreferrer"><b>Instagram</b><span>@srivastava_dev.45</span></a>
-          <a class="card contact-card reveal" href="https://www.instagram.com/dsxproduction45/" target="_blank" rel="noopener noreferrer"><b>Instagram (DSX)</b><span>@dsxproduction45</span></a>
-          <div class="card contact-card reveal static"><b>Location</b><span>Siwan, Bihar, India</span></div>
+          <a class="card contact-card reveal" data-anim="slide-left" href="mailto:dsxproduction45@gmail.com"><b>Email</b><span>dsxproduction45@gmail.com</span></a>
+          <a class="card contact-card reveal" data-anim="pop" href="https://wa.me/918368283753?text=Hello%20Dev%2C%20I%20visited%20your%20portfolio." target="_blank" rel="noopener noreferrer"><b>WhatsApp</b><span>+91 83682 83753</span></a>
+          <a class="card contact-card reveal" data-anim="pop" href="https://www.instagram.com/srivastava_dev.45/" target="_blank" rel="noopener noreferrer"><b>Instagram</b><span>@srivastava_dev.45</span></a>
+          <a class="card contact-card reveal" data-anim="pop" href="https://www.instagram.com/dsxproduction45/" target="_blank" rel="noopener noreferrer"><b>Instagram (DSX)</b><span>@dsxproduction45</span></a>
+          <a class="card contact-card reveal" data-anim="slide-right" href="https://dsxproduction.netlify.app" target="_blank" rel="noopener noreferrer"><b>Official website</b><span>dsxproduction.netlify.app</span></a>
         </div>
       </section>
 
@@ -241,15 +304,34 @@
       </footer>
     </div>
 
-    <!-- GALLERY (opens as its own page when the photo is tapped) -->
+    <!-- ============ GALLERY PAGE (#gallery) ============ -->
     <section id="gallery-view" class="gallery-view" aria-labelledby="gallery-title" hidden>
       <div class="gallery-head">
-        <a class="btn btn-small" href="#top" data-back>&larr; Back to portfolio</a>
+        <a class="btn-back" href="#" data-back>&larr; Back to portfolio</a>
         <h2 id="gallery-title">Photo gallery</h2>
       </div>
       <div class="gallery-grid" id="gallery-grid"></div>
     </section>
+
+    <!-- ============ BROWSER AI PAGE (#ai) ============ -->
+    <section id="ai-panel" class="ai-panel" aria-label="DSX AI Browser AI chat" hidden>
+      <header class="ai-head">
+        <a class="ai-back" href="#" aria-label="Back to portfolio">&larr; Back to portfolio</a>
+        <div class="ai-title"><b>DSX AI</b><span>Browser AI &middot; Dev Srivastava</span></div>
+      </header>
+      <div class="ai-log" id="ai-log" aria-live="polite"></div>
+      <form class="ai-input" id="ai-form" autocomplete="off">
+        <input id="ai-input" type="text" maxlength="500" placeholder="Type a message..." aria-label="Type a message">
+        <button class="ai-send" id="ai-send" type="submit">Send</button>
+      </form>
+    </section>
   </main>
+
+  <!-- Floating Browser AI button (hidden on the AI and gallery pages) -->
+  <a class="ai-fab" id="ai-fab" href="#ai" aria-label="Open DSX AI Browser AI">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="7" width="16" height="12" rx="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="9.5" cy="13" r="1.4" fill="currentColor"/><circle cx="14.5" cy="13" r="1.4" fill="currentColor"/><path d="M12 7V4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    <span>Browser AI</span>
+  </a>
 
   <div class="lightbox" id="lightbox" hidden role="dialog" aria-modal="true" aria-label="Image viewer">
     <button class="lb-close" type="button" aria-label="Close">&times;</button>
@@ -258,22 +340,6 @@
       <figcaption id="lb-caption"></figcaption>
     </figure>
   </div>
-
-  <button class="ai-fab" id="ai-fab" type="button" aria-controls="ai-panel" aria-expanded="false" aria-label="Open DSX AI chat">
-    <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="7" width="16" height="12" rx="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="9.5" cy="13" r="1.4" fill="currentColor"/><circle cx="14.5" cy="13" r="1.4" fill="currentColor"/><path d="M12 7V4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
-    <span>DSX AI</span>
-  </button>
-  <section class="ai-panel" id="ai-panel" hidden aria-label="DSX AI chat">
-    <header class="ai-head">
-      <div><b>DSX AI</b><span>Guided enquiry &middot; Dev Srivastava</span></div>
-      <button class="ai-close" type="button" aria-label="Close chat">&times;</button>
-    </header>
-    <div class="ai-log" id="ai-log" aria-live="polite"></div>
-    <form class="ai-input" id="ai-form" autocomplete="off">
-      <input id="ai-input" type="text" maxlength="500" placeholder="Type a message..." aria-label="Type a message">
-      <button class="ai-send" id="ai-send" type="submit">Send</button>
-    </form>
-  </section>
 
   <script src="script.js"></script>
   <script src="assistant.js"></script>
